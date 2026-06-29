@@ -1,0 +1,14 @@
+<p>home works!{{ nome }}</p>
+
+<button [attr.aria-label]="nome" (click)="submit()">Clique aqui</button>
+
+@if(deveMostrar){
+    <h1>Mostrando o h1</h1>
+} @else {
+    <p>Não está mostrando</p>
+}
+
+@for(item of items; track item){
+    <p>{{ item }}</p>
+}
+<h1> {{ minhasInformacoes() }}</h1>
